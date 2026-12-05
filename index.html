@@ -475,7 +475,8 @@ window.openEntry=(li,start)=>{if(li.classList.contains('mtg')){li.querySelector(
   const f=q.querySelector('footer');if(f){const c=f.cloneNode(true);c.querySelectorAll('a[href^="src/"]').forEach(x=>x.remove());panel.append(c)}
   if(g.items.length>1){const r=el('div','oepass');r.append(el('span',null,g.items.length+' passages cited:'));g.items.forEach((o,i)=>{const w=(o.q.querySelector('mark')||{}).textContent||o.q.querySelector('img')?.alt||'passage '+(i+1);const btn=el('button',null,'“'+(w.length>48?w.slice(0,46)+'…':w)+'”');btn.setAttribute('aria-pressed',i===j);btn.onclick=()=>pick(n,i);r.append(btn)});panel.append(r)}
   const doc=it.path&&ORIGS[it.path.slice(4,-5)];const pic=!(doc&&doc[2])&&q.querySelector(':scope>a>img');if(pic){panel.append(el('div','oeh','The quoted passage, pictured'));const im=pic.cloneNode();im.loading='eager';panel.append(im)}
-  if(!it.path)return;const t=document.getElementById('doc-'+it.path.slice(4,-5));if(!t){if(document.readyState==='loading'){panel.append(el('p','mut','The saved copy is still downloading…'));document.addEventListener('readystatechange',()=>{if(panel.isConnected&&tabs.children[n].getAttribute('aria-pressed')==='true')pick(n,j)},{once:true})}return}
+  const words=()=>{const c=q.cloneNode(true);c.querySelectorAll('footer,img,.c').forEach(x=>x.remove());panel.append(el('div','oeh','The quoted words'),c,el('p','mut','No copy of this source is republished here. Use the link above to read it at the publisher.'))};
+  if(!it.path){words();return}const t=document.getElementById('doc-'+it.path.slice(4,-5));if(!t){if(document.readyState==='loading'){panel.append(el('p','mut','The saved copy is still downloading…'));document.addEventListener('readystatechange',()=>{if(panel.isConnected&&tabs.children[n].getAttribute('aria-pressed')==='true')pick(n,j)},{once:true})}else words();return}
   panel.append(el('div','oeh','The saved source, at the quoted words'));const box2=el('div','oedoc');box2.append(t.content.cloneNode(true));panel.append(box2);
   const m=cited(box2,g.items.map(o=>o.frag),it.frag);
   if(window.dress&&dress(box2,it.path.slice(4,-5),it.frag)){box2.classList.add('asis');box2.previousElementSibling.textContent='The saved source, at the quoted words'}
@@ -919,6 +920,64 @@ btn.onclick=e=>{e.stopPropagation();draw();sheet.showModal();B.style.overflow='h
 sheet.addEventListener('click',e=>{e.stopPropagation();if(e.target===sheet)sheet.close()});
 sheet.addEventListener('close',()=>{B.style.overflow=''});
 const was=window.apply;window.apply=function(){was();face()};setTimeout(face,360)})();</script>
+<div id="mchips" role="toolbar" aria-label="Topics"></div>
+<button type="button" id="mmenubtn" aria-haspopup="dialog" aria-label="Menu">⋯</button><dialog id="mmenu" aria-label="Menu"></dialog>
+<style>
+#mchips,#mmenubtn{display:none}
+@media(max-width:700px){
+ body.touch,body{padding:0 12px 40px!important}
+ body.touch #tsheetbtn{display:none}
+ /* one row to search, one row of topics, a thin strip of years */
+ body #fbar{margin:0 -12px!important;padding:8px 12px 0!important;background:var(--bg)}
+ body #frow{display:flex;gap:8px;align-items:center}
+ body #modebtn,body #libbtn,body #srcbtn,body #editbtn,body #fbtns,body #fcount{display:none!important}
+ body #fq{font-size:16px!important;min-height:44px;padding:8px 14px!important;border-radius:12px;width:100%;box-sizing:border-box}
+ body #mmenubtn{display:block;flex:none;width:44px;height:44px;margin:0;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:22px;line-height:1}
+ body #mchips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -12px;padding:9px 12px;scroll-padding:12px}#mchips::-webkit-scrollbar{display:none}
+ #mchips button{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:38px;margin:0;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:500 14px system-ui,sans-serif;white-space:nowrap;touch-action:manipulation}
+ #mchips button i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+ #mchips button[aria-pressed=true]{background:var(--c,var(--fg));border-color:var(--c,var(--fg));color:#fff;font-weight:600}#mchips button[aria-pressed=true] i{background:#fff}#mchips button.all[aria-pressed=true]{color:var(--bg)}
+ #mchips button.dim{opacity:.45}
+ html body.story #fstate,html body #fstate{display:none!important}html body.story.mfilters #fstate,html body.mfilters #fstate{display:flex!important;flex-wrap:wrap;padding-bottom:6px}
+ html body:not(.mfilters) #fclear{display:none!important}html body.mfilters #fclear{flex:none;min-height:44px}
+ html body #frow{flex-wrap:nowrap!important}html body #fsearch{flex:1 1 0!important;width:auto;min-width:0!important}
+ html body #lanehead.slim #ropectl,html body #lanehead #ropectl,html body #zoomc{display:none!important}
+ body #lanehead.slim{margin:0 -12px 8px!important;padding:0 8px 2px!important;transition:transform .2s,opacity .2s}
+ body.tuck #lanehead.slim{transform:translateY(-110%);opacity:0;pointer-events:none}
+ /* more room for the words */
+ body #tl ol{padding-left:16px!important}
+ body #tl ol>li{margin-bottom:22px!important}
+ body #tl ol>li>time{font-size:12.5px}
+ body #tl ol>li>h3{font-size:17.5px!important;line-height:1.3;margin:1px 0 4px}
+ body #tl ol>li>.sum{font-size:15.5px;line-height:1.5;margin:6px 0 0}
+ body.story #tl ol>li>.schips,body.story #tl ol>li:not(.mtg)>.tags{display:inline-flex!important;flex-wrap:wrap;vertical-align:top;margin:3px 6px 0 0}
+ body.story #tl ol>li>.sum{display:block}
+ body #tl .schips button,body #tl .tags button.t{min-height:30px;font-size:12.5px;margin:0 6px 4px 0}
+ /* a source opens as a page of its own, with one obvious way back */
+ body dialog#ov,body dialog#deep{width:100vw!important;height:100dvh!important;max-width:100vw!important;max-height:100dvh!important;margin:0;border:0!important;border-radius:0!important}
+ body #ovc{visibility:hidden}body #ovx{min-height:44px;padding:0 18px;font-weight:600}
+ body #ov .oetabs{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px}body #ov .oetabs button{flex:none;min-height:40px}
+}
+#mmenu{width:100%;max-width:560px;margin:auto auto 0;padding:8px 16px calc(14px + env(safe-area-inset-bottom));box-sizing:border-box;border:1px solid var(--line);border-radius:18px 18px 0 0;background:var(--bg);color:var(--fg)}#mmenu::backdrop{background:rgba(0,0,0,.45)}
+#mmenu a,#mmenu button{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;width:100%;min-height:58px;margin:0;padding:6px 4px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;color:var(--fg);font:600 16px system-ui,sans-serif;text-decoration:none;text-align:left}
+#mmenu small{font-weight:400;font-size:12.5px;color:var(--mut)}#mmenu .x{align-items:center;border:0}
+</style>
+<script>(()=>{const B=document.body,T=FDATA.threads,G=Object.keys(T).filter(k=>!T[k].g&&T[k].kids.length),bar=document.getElementById('mchips'),menu=document.getElementById('mmenu'),mb=document.getElementById('mmenubtn'),narrow=matchMedia('(max-width:700px)');
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;if(t==='button')e.type='button';return e};
+const fbar=document.getElementById('fbar'),row=document.getElementById('frow');row.append(mb);row.after(bar);
+function chips(){const F=threadCtl.F,x=bar.scrollLeft;bar.textContent='';const all=el('button','all','All');all.setAttribute('aria-pressed',!F.off.size);all.onclick=e=>{e.stopPropagation();threadCtl.all();chips()};bar.append(all);
+ for(const g of G){const b=el('button'),only=threadCtl.isOnly(g);b.style.setProperty('--c',T[g].c);b.setAttribute('aria-pressed',only);if(F.off.size&&!threadCtl.isOn(g))b.className='dim';b.append(el('i'),T[g].t);b.onclick=e=>{e.stopPropagation();only?threadCtl.all():threadCtl.only(g);chips()};bar.append(b)}
+ const more=el('button',null,'Choose…');more.onclick=e=>{e.stopPropagation();document.getElementById('tsheetbtn').click()};bar.append(more);bar.scrollLeft=x;
+ B.classList.toggle('mfilters',['q','date','src','hide'].some(k=>F[k]&&F[k].size)||(typeof selP!=='undefined'&&selP.size>0))}
+mb.onclick=e=>{e.stopPropagation();menu.textContent='';const item=(title,note,href,go)=>{const a=el(href?'a':'button',null,title);if(href)a.href=href;else a.onclick=()=>{menu.close();go()};if(note)a.append(el('small',null,note));menu.append(a)};
+ item('Library','Reports, news coverage and columns','library.html');item('Sources','Every saved source, in a table','sources.html');item('Edits','What was corrected, and the old wording','corrections.html');
+ const m=document.getElementById('modebtn');if(m)item(B.classList.contains('story')?'Explore view':'Story view',B.classList.contains('story')?'Threads, people, and every quote inline':'Back to headlines and summaries',null,()=>m.click());
+ const c=el('button','x','Close');c.onclick=()=>menu.close();menu.append(c);menu.showModal()};
+menu.addEventListener('click',e=>{e.stopPropagation();if(e.target===menu)menu.close()});
+/* the strip of years steps aside while reading down and returns on the way up */
+let last=scrollY,hand=false;for(const t of['touchstart','wheel'])addEventListener(t,()=>{hand=true},{passive:true,once:true});addEventListener('scroll',()=>{const y=scrollY,d=y-last;if(Math.abs(d)<12)return;B.classList.toggle('tuck',hand&&narrow.matches&&d>0);last=y},{passive:true});
+const fq=document.getElementById('fq'),long=fq.placeholder,hint=()=>{fq.placeholder=narrow.matches?'Search everything':long};narrow.addEventListener('change',hint);hint();
+const was=window.apply;window.apply=function(){was();chips()};setTimeout(chips,380)})();</script>
 <script>initFilters()</script><script>dispatchEvent(new Event("DOMContentLoaded"));setTimeout(()=>document.documentElement.classList.add("ready"),800)</script><template id="doc-RPT-2010-HUD-HIC"><h2>HUD: HUD CoC Housing Inventory Count report, TN-504 Nashville-Davidson County, 2010</h2><pre><mark data-m="p1-0-144" data-addr="page 1, characters 0–144 of the text layer of RPT-2010-HUD-HIC (PDF text has no direct byte offset) · file sha256 c96867fc903faaa0eabe64d8a5a467c012878e9c191961502c33e2916b3fd3df">HUD&#x27;s 2010 Continuum of Care Homeless Assistance Programs
 Housing Inventory Chart Report
 Important Notes About This Data:This report is based on</mark> information provided to HUD by Continuums of Care in the 2010 Continuum of Care application and has not been independently verified by
