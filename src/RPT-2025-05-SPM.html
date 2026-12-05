@@ -1,0 +1,232 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>OHS: Systems Performance Measures (2024 Report)</title><style>.lg{display:inline-flex;align-items:center;justify-content:center;position:relative;width:18px;height:18px;border-radius:4px;background:var(--box);border:1px solid var(--line);margin-right:6px;vertical-align:-4px;flex:none;overflow:hidden}.lg:before{content:attr(data-m);font-size:8.5px;font-weight:700;color:var(--mut)}.lg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}:root{--bg:#fff;--fg:#1c1c1e;--mut:#66666e;--line:#d8d8de;--acc:#6b3fa0;--rule:#b3261e;--box:#f6f6f8}
+@media(prefers-color-scheme:dark){:root{--bg:#141416;--fg:#e8e8ea;--mut:#a0a0a8;--line:#34343a;--acc:#b99be0;--rule:#e5736b;--box:#1e1e22}}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,sans-serif;margin:0 auto;max-width:760px;padding:32px 20px 80px}
+a{color:var(--acc)}h1{font-size:26px;line-height:1.25;margin:0 0 6px}.mut,small{color:var(--mut)}
+ol{list-style:none;padding:0 0 0 22px;margin:0;border-left:2px solid var(--line)}li{position:relative;margin:0 0 34px}
+li:before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+li.future:before{background:var(--bg);border:2px solid var(--acc);width:8px;height:8px}
+h2.y{font-size:14px;color:var(--mut);margin:36px 0 14px;letter-spacing:.06em}time{font-size:13px;color:var(--mut)}h3{font-size:17px;margin:2px 0 8px}
+blockquote{margin:8px 0;padding:8px 12px;border-left:3px solid var(--rule);background:var(--box);font-size:14px;overflow-wrap:anywhere}
+blockquote .c{color:var(--mut)}mark{background:transparent;color:var(--fg);font-weight:600}footer{font-size:13px;margin-top:6px;color:var(--mut)}
+nav{margin:16px 0}button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:14px;padding:3px 12px;margin:0 6px 6px 0;cursor:pointer}button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+pre{white-space:pre-wrap;font:14px/1.6 system-ui;overflow-wrap:anywhere}pre mark{font-weight:400;background:#e9def7;color:#1c1c1e}pre mark:target{background:#ffe58a;outline:2px solid var(--rule)}mark{scroll-margin-top:40vh}.sum{margin:4px 0 8px}.who{margin:0 0 8px}button.p{color:var(--fg);text-align:left}button.p b{font-weight:600;color:var(--acc)}button.p span{color:var(--mut)}button.p.on{border-color:var(--acc);background:var(--acc)}button.p.on b,button.p.on span{color:#fff}
+.s{font-size:20px;margin:28px 0 8px}button.play{font:inherit;font-size:13px;font-weight:600;border:1.5px solid var(--acc);color:var(--acc);background:var(--bg);border-radius:999px;padding:2px 12px;margin:2px 4px 2px 0;cursor:pointer}button.play:hover{background:var(--acc);color:#fff}details.arc{margin:8px 0}details.arc summary{cursor:pointer;font-weight:600}details.arc table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:6px}details.arc th{text-align:left;width:24%;vertical-align:top;padding:5px 8px;border:1px solid var(--line);background:var(--bg);font-weight:600}details.arc td{padding:5px 8px;border:1px solid var(--line)}a.arcj{display:block;margin:0 0 3px}.gap{color:var(--mut);font-style:italic}.tg{border-left:4px solid var(--line);padding:2px 0 2px 12px;margin:10px 0}.tg>button.t.big{font-size:17px;font-weight:600}.tg>p{margin:2px 0 6px;font-size:13px}details.subs{margin:4px 0 2px}details.subs>summary{cursor:pointer;font-size:13px;color:var(--mut)}details.subs>p{margin:4px 0 6px;font-size:13px}.tg .threads button.t.big{font-size:13px}.threads{display:flex;flex-wrap:wrap}button.t.big{font-size:15px;padding:6px 14px}button.t span{color:var(--mut)}button.t.on{background:var(--acc);border-color:var(--acc);color:#fff}button.t.on span{color:#fff}.tags button{font-size:11px;padding:1px 8px}
+.tp{background:var(--box);border-radius:10px;padding:12px 16px;margin:8px 0}ul.spine{padding-left:18px}ul.spine li{margin:0 0 10px}ul.spine li:before{display:none}
+
+
+
+details.cast{border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:20px 0}details.cast>summary{font-size:18px;cursor:pointer}
+
+
+
+blockquote.shot img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+</style><style>details.fixed{margin:6px 0;font-size:13px;color:var(--mut)}details.fixed>summary{cursor:pointer;display:inline-block;border:1px solid var(--rule);color:var(--rule);border-radius:99px;padding:1px 10px;font-weight:600;font-size:12px;list-style:none}details.fixed>summary::-webkit-details-marker{display:none}details.fixed ul{margin:6px 0 0;padding-left:18px}details.fixed li{position:static;margin:0 0 4px}details.fixed del{color:var(--mut);text-decoration-color:var(--rule)}</style><p><a href="../index.html">← timeline</a></p><h1>OHS: Systems Performance Measures (2024 Report)</h1><p class="mut"><small>Text taken from the saved copy. Fingerprint (SHA-256) 35cfc4a42bec8da3926b52e34fb69a3a5a11d9bb0b401ae83d0edad2f932550d</small></p><pre><mark id="p1-0-196">2024 HUD System Performance Measures
+Nashville-Davidson County HMIS, Reporting Period: 10/1/2023-9/30/2024
+
+Measure 1
+
+What is the average number
+of days that people are
+experiencing homelessness?</mark>
+
+Measure 2
+
+How many people exited programs to
+permanent housing destinations, then
+returned to homelessness?
+
+of homelessness for people who
+59 days
+stayed in Emergency Shelters or Safe
+Haven beds
+
+96
+
+days of homelessness for people who
+stayed in Emergency Shelters, Safe
+Havens, or Transitional Housing
+
+of homelessness for people who
+1,038 days
+stayed in Emergency Shelters, Safe
+Havens, Transitional Housing, and
+Permanent Housing (prior to their
+Permanent Housing move-in date)
+
+Measure 3
+
+Exited from Street
+Outreach programs
+
+returns in returns in 6-12
+&lt;6 months
+months
+
+312
+
+16 (5%)
+
+22 (7%)
+
+Exited from
+Emergency Shelters
+
+258
+
+14 (5%)
+
+Exited from
+Transitional Housing
+
+168
+
+Exited from Safe
+Haven programs
+Exited from
+Permanent Housing
+programs
+
+How many people are
+experiencing homelessness in
+Nashville?
+
+2,094 Point in Time Count 1/25/24
+3,159
+
+# of exits
+(2 years
+ago)
+
+Sheltered Unduplicated Count 10/1/239/30/24 based on HMIS data from
+Emergency Shelters, Safe Havens, and
+Transitional Housing
+
+total
+returns in 13- returns in 2
+24 months
+years
+
+39 (13%)
+
+77 (25%)
+
+12 (5%)
+
+13 (5%)
+
+39 (15%)
+
+1 (1%)
+
+8 (5%)
+
+8 (5%)
+
+17 (10%)
+
+5
+
+0 (0%)
+
+0 (0%)
+
+2 (40%)
+
+2 (40%)
+
+815
+
+22 (3%)
+
+10 (1%)
+
+60 (7%)
+
+92 (11%)
+
+Measure 4
+
+How many people in CoC-funded
+programs gained income?
+
+stayers in CoC-funded programs (people who
+44% of
+had not yet exited by the end of the reporting period)
+increased their total income.
+
+leavers (people who exited during the reporting
+22% of
+period) increased their total income.
+
+Measure 5
+
+How many people served were
+experiencing homelessness for the
+first time?
+entered Emergency Shelters, Safe
+2,211 people
+Havens, and Transitional Housing during the
+reporting period who had no prior
+enrollments in HMIS.
+
+2,651
+
+people entered Emergency Shelters, Safe
+Havens, Transitional Housing, and Permanent
+Housing during the reporting period who had
+no prior enrollments in HMIS.
+
+Measure 7
+
+How many people who were
+experiencing homelessness moved into
+or retained permanent housing?
+people exited from Street Outreach
+
+270 programs to permanent housing (36% of SO
+exits)
+
+1,041
+
+people exited from Emergency Shelters, Safe
+Havens, Transitional Housing, or Rapid
+Rehousing programs to permanent housing
+(45% of ES/SH/TH/RRH exits)
+
+1,989
+
+people in Permanent Housing programs
+retained permanent housing (96% of PH
+exits)
+
+HUD System Performance Measures
+HUD has developed the following seven system-level performance measures to help communities
+gauge their progress in preventing and ending homelessness. In order to encourage all local service
+providers to regularly measure and evaluate their progress in meeting the needs of people
+experiencing homelessness, HUD considers CoCs&#x27; System Performance data each year when
+awarding CoC funding through the CoC NOFO. The System Performance Measures can also be used
+locally to assess the system&#x27;s functionality and to identify gaps in services. For CoCs to accurately
+assess their progress using these measures, they must ensure that their data are as complete and
+accurate as possible, from data entry to report generation. In order to fully understand and report
+on these metrics accurately, Nashville&#x27;s CoC must continue to expand HMIS coverage among
+provider agencies.
+Measure 1: Length of Time Persons Remain Homeless
+Desired Outcome: Reduction in the average and median length of time persons remain homeless
+Measure 2: The Extent to which Persons who Exit Homelessness to Permanent Housing
+Destinations Return to Homelessness within 6 to 12 Months and within 2 years
+Desired Outcome: Reduction in the percent of persons who return to homelessness
+Measure 3: Number of Homeless Persons
+Desired Outcome: Reduction in the number of persons who are homeless
+Measure 4: Employment and Income Growth for Homeless Persons in CoC Program-funded
+Projects
+Desired Outcome: Increase in the percent of adults who gain or increase employment or nonemployment cash income over time
+Measure 5: Number of Persons who Become Homeless for the First Time
+Desired Outcome: Reduction in the number of persons who become homeless for the first time
+Measure 6: Homelessness Prevention and Housing Placement of Persons Defined by Category 3 of
+HUDʼs Homeless Definition in CoC Program-funded Projects
+Not applicable to Nashville, only measured in high-performing communities
+Measure 7: Successful Placement in Permanent Housing
+Desired Outcome: Increase in the percent of persons who exit to an ES, SH, TH, or permanent
+housing destination.
+
+</pre>

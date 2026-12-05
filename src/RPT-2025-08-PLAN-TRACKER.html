@@ -1,0 +1,1801 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>HPC: Strategic Plan Tracker (Updated August 2025)</title><style>.lg{display:inline-flex;align-items:center;justify-content:center;position:relative;width:18px;height:18px;border-radius:4px;background:var(--box);border:1px solid var(--line);margin-right:6px;vertical-align:-4px;flex:none;overflow:hidden}.lg:before{content:attr(data-m);font-size:8.5px;font-weight:700;color:var(--mut)}.lg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}:root{--bg:#fff;--fg:#1c1c1e;--mut:#66666e;--line:#d8d8de;--acc:#6b3fa0;--rule:#b3261e;--box:#f6f6f8}
+@media(prefers-color-scheme:dark){:root{--bg:#141416;--fg:#e8e8ea;--mut:#a0a0a8;--line:#34343a;--acc:#b99be0;--rule:#e5736b;--box:#1e1e22}}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,sans-serif;margin:0 auto;max-width:760px;padding:32px 20px 80px}
+a{color:var(--acc)}h1{font-size:26px;line-height:1.25;margin:0 0 6px}.mut,small{color:var(--mut)}
+ol{list-style:none;padding:0 0 0 22px;margin:0;border-left:2px solid var(--line)}li{position:relative;margin:0 0 34px}
+li:before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+li.future:before{background:var(--bg);border:2px solid var(--acc);width:8px;height:8px}
+h2.y{font-size:14px;color:var(--mut);margin:36px 0 14px;letter-spacing:.06em}time{font-size:13px;color:var(--mut)}h3{font-size:17px;margin:2px 0 8px}
+blockquote{margin:8px 0;padding:8px 12px;border-left:3px solid var(--rule);background:var(--box);font-size:14px;overflow-wrap:anywhere}
+blockquote .c{color:var(--mut)}mark{background:transparent;color:var(--fg);font-weight:600}footer{font-size:13px;margin-top:6px;color:var(--mut)}
+nav{margin:16px 0}button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:14px;padding:3px 12px;margin:0 6px 6px 0;cursor:pointer}button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+pre{white-space:pre-wrap;font:14px/1.6 system-ui;overflow-wrap:anywhere}pre mark{font-weight:400;background:#e9def7;color:#1c1c1e}pre mark:target{background:#ffe58a;outline:2px solid var(--rule)}mark{scroll-margin-top:40vh}.sum{margin:4px 0 8px}.who{margin:0 0 8px}button.p{color:var(--fg);text-align:left}button.p b{font-weight:600;color:var(--acc)}button.p span{color:var(--mut)}button.p.on{border-color:var(--acc);background:var(--acc)}button.p.on b,button.p.on span{color:#fff}
+.s{font-size:20px;margin:28px 0 8px}button.play{font:inherit;font-size:13px;font-weight:600;border:1.5px solid var(--acc);color:var(--acc);background:var(--bg);border-radius:999px;padding:2px 12px;margin:2px 4px 2px 0;cursor:pointer}button.play:hover{background:var(--acc);color:#fff}details.arc{margin:8px 0}details.arc summary{cursor:pointer;font-weight:600}details.arc table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:6px}details.arc th{text-align:left;width:24%;vertical-align:top;padding:5px 8px;border:1px solid var(--line);background:var(--bg);font-weight:600}details.arc td{padding:5px 8px;border:1px solid var(--line)}a.arcj{display:block;margin:0 0 3px}.gap{color:var(--mut);font-style:italic}.tg{border-left:4px solid var(--line);padding:2px 0 2px 12px;margin:10px 0}.tg>button.t.big{font-size:17px;font-weight:600}.tg>p{margin:2px 0 6px;font-size:13px}details.subs{margin:4px 0 2px}details.subs>summary{cursor:pointer;font-size:13px;color:var(--mut)}details.subs>p{margin:4px 0 6px;font-size:13px}.tg .threads button.t.big{font-size:13px}.threads{display:flex;flex-wrap:wrap}button.t.big{font-size:15px;padding:6px 14px}button.t span{color:var(--mut)}button.t.on{background:var(--acc);border-color:var(--acc);color:#fff}button.t.on span{color:#fff}.tags button{font-size:11px;padding:1px 8px}
+.tp{background:var(--box);border-radius:10px;padding:12px 16px;margin:8px 0}ul.spine{padding-left:18px}ul.spine li{margin:0 0 10px}ul.spine li:before{display:none}
+
+
+
+details.cast{border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:20px 0}details.cast>summary{font-size:18px;cursor:pointer}
+
+
+
+blockquote.shot img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+</style><style>details.fixed{margin:6px 0;font-size:13px;color:var(--mut)}details.fixed>summary{cursor:pointer;display:inline-block;border:1px solid var(--rule);color:var(--rule);border-radius:99px;padding:1px 10px;font-weight:600;font-size:12px;list-style:none}details.fixed>summary::-webkit-details-marker{display:none}details.fixed ul{margin:6px 0 0;padding-left:18px}details.fixed li{position:static;margin:0 0 4px}details.fixed del{color:var(--mut);text-decoration-color:var(--rule)}</style><p><a href="../index.html">← timeline</a></p><h1>HPC: Strategic Plan Tracker (Updated August 2025)</h1><p class="mut"><small>Text taken from the saved copy. Fingerprint (SHA-256) a447d68cfcb3573a580ffac0a42eceb339cc8e28457f74509901ce193794ccaa</small></p><pre>Continuum of Care Strategic Plan Tracker (Last Updated 8/5/25)
+OBJECTIVE DESCRIPTION
+
+ACTIVITIES
+
+TASKS
+i. Reexamine, reassess, and redefine focus of
+HPC committees.
+
+RESPONSIBLE
+
+All Chairs
+
+CONSULT
+HPC, Executive,
+Initiatives Efficiency
+
+TIMELINE
+
+STATUS
+
+Q3 2025
+
+Early Stages
+
+ii. HPC Executive Committee, in consultation
+with HPC committee chairs, assign ownership
+Executive
+and tracking of all strategic plan action steps to
+committees.
+
+Initiatives Efficiency, All
+Q2 2025
+Chairs
+
+Early Stages
+
+iii. Schedule quarterly meetings between CoC
+committee chairs and staff.
+
+OHS
+
+Executive, All Chairs
+
+Q2 2025
+
+Done
+
+iv. Require membership on at least one
+committee for all HPC members.
+
+Charter
+
+All Chairs, Executive,
+HPC
+
+Q2 2025, Q3
+2025
+
+Early Stages
+
+i. Establish an engaged and effective
+Consumer Advisory Board for individuals with
+lived experience with dedicated staff support.
+
+CAB
+
+Initiatives Efficiency,
+Executive, N &amp; M
+
+Q2 2025
+
+Off Track
+
+ii. Implement approaches to attain a
+welcoming, inclusive environment built on
+authentic collaboration
+
+CAB
+
+Initiatives Efficiency,
+Executive, N &amp; M
+
+Q2 2025
+
+Define Tasks
+
+i. Create opportunities for CoC members to
+form mutually beneficial relationships that
+foster trust and collaboration.
+
+N&amp;M
+
+Initiatives Efficiency
+
+Early Stages
+
+ii. Provide opportunities for better
+communication and alignment of resources
+and expertise among CoC members.
+
+N&amp;M
+
+Executive
+
+Define Tasks
+
+a. Committees
+
+b. Individuals with
+Lived Experience
+
+1.1
+
+Reexamine and strengthen
+collaborative infrastructure
+and roles played by key
+stakeholders, including
+individuals with lived
+experience, governance,
+committees, and members.
+
+c. CoC Members
+
+i. Identify and engage with critical stakeholders
+in local, state, and federal government, the
+N &amp; M, HPC, OHS, GM CAB
+business community, and faith-based
+communities.
+
+d. Other Key
+Stakeholders
+
+Define Tasks
+
+UPDATES
+NOTES
+Many committees are working
+Task needs to be adjusted to become
+on redrafting committee
+a SMART goal. Create a tracker that
+descriptions for the Charter to
+will help monitor progress for each
+better reflect their current or
+committee.
+desired scope.
+All Chairs and Executive
+Committee have reviewed the
+Strategic Plan Tracker. A
+Executive Committee take the lead
+dedicated conversation to
+and work with Initiatives Efficiency
+assign ownership of lingering
+and All Chairs on this task.
+action items has not yet
+happened.
+Meetings have been scheduled
+for every other 4th Friday of the
+month. All Chairs and HPC
+members have been invited.
+This has been added to the
+This needs to be adjusted in the CoC
+Charter Committee&#x27;s notes of
+Charter. The last Charter change only
+concerns to be addressed in the says that members are &quot;encouraged&quot;
+Charter. The committee has not to join. The Executive Committee can
+yet discussed this topic or
+help nudge current members to join
+drafted replacement language. committees.
+This has been included in the
+CAB&#x27;s goals. The CAB&#x27;s
+progress has been limited by
+Outline goals for engagement that are
+barriers to compensation. The
+both ambitious and achievable for the
+CAB is working with the Charter next year. Connect to the CAB
+Committee to explore the option Sustainability Plan.
+of moving the CAB out from
+under the HPC.
+Clarify what the CAB&#x27;s role within the
+CoC is and what it looks like for them
+This has been included in the
+CAB&#x27;s goals. The CAB needs to to collaborate across the CoC. Clarify
+define what it looks like to attain whether the CAB needs to be pulled
+out of the CoC to allow payment and
+a &quot;welcoming, inclusive
+improved collaboration. Define
+environment built on authentic
+metrics for inclusivity and
+collaboration&quot;.
+collaboration.
+Need to create sub-tasks for
+The Nominating &amp; Membership addressing trust and collaboration.
+Nominating &amp; Membership need to
+Committee has implemented
+strategies to improve trust and first figure out HPC downsizing,
+timeline for getting this done, how to
+collaboration in General
+get the GM needs to be more involved
+Membership meetings. The
+and more productive - opportunities to
+committee is not sure what
+additional strategies to pursue. voice what is needed. N&amp;M has taken
+the lead so far on this task.
+It is unclear what action steps
+Would it be helpful to have the HPC
+are needed. Many in the
+Executive Committee help make the
+community have suggested
+GM agenda? Clarify how Executive
+dashboard and other strategies
+Committee is involved. Need to have
+for increasing communication
+processes in place to make progress.
+and alignment, but it is not clear
+Ensure we are building from meeting
+what it would look like to
+to meeting.
+implement those strategies.
+Recruit for General Membership.
+What is the number we are looking
+Nominating &amp; Membership and for? Identify specific types of
+OHS continue to recruit for the stakeholders. N&amp;M doing outreach to
+get folks involved. Trying to get folks
+CoC. It is unclear what
+more involved. Cant start to recruit
+additional action steps are
+until the GM is better aligned. Need
+needed and how it could be
+determined when this objective spaces to feel productive first. Create
+a space that people want to come
+has been achieved.
+back to. Who is committed to being
+here and who needs to be reached?
+
+Continuum of Care Strategic Plan Tracker (Last Updated 8/5/25)
+OBJECTIVE DESCRIPTION
+
+ACTIVITIES
+d. Other Key
+Stakeholders
+
+TASKS
+
+RESPONSIBLE
+
+CONSULT
+
+TIMELINE
+
+STATUS
+
+ii. Focus on raising the funds needed to end
+homelessness in our community.
+
+HPC, OHS, PEC
+
+CAB
+
+Define Tasks
+
+iii. Utilize effective systems mapping.
+
+OHS, Initiatives
+Efficiency, Executive
+
+CAB, HPC
+
+Define Tasks
+
+i. Housing
+
+Housing, OHS,
+Housing Division
+
+Data/HMIS, CAB,
+SWOP
+
+On Track
+
+ii. <mark id="p2-5700-147">Affordable housing, including housing
+affordable to those making 0-30% of AMI
+
+Housing, OHS,
+Housing Division
+
+Data/HMIS, CAB,
+SWOP
+
+On Track
+
+iii.</mark> Dedicated housing for people experiencing
+homelessness
+
+Housing, OHS
+
+Data/HMIS, CAB,
+SWOP, PEC, Housing
+Division
+
+On Track
+
+UPDATES
+NOTES
+OHS, HPC, and PEC have all
+talked about needing to increase How much are we trying to raise?
+and diversify funding to address What limits exist for raising funds.
+homelessness. There are not
+What are the rules. Spell out
+clear action steps at this stage objectives for paying people with lived
+for how this task is to be
+experience.
+completed.
+Many committees have
+What does it mean to utilize effective
+discussed a desire to utilize
+systems mapping. Does this All
+systems mapping, but it is not
+Chairs meeting count as systems
+clear what would be involved in
+mapping?
+achieving this objective.
+Housing Opportunities has been
+Need more context for what needs to
+working on creating an inventory
+be inventoried to determine what is
+of housing models. The Housing
+enough. The Housing Opportunities
+Division tracks housing more
+Committee is working on a needs
+broadly, including their efforts
+assessment and exploring models for
+related to the Unified Housing
+housing. Goals from the full Strategic
+Strategy. It is not clear what
+Plan might also help inform how to
+more is needed for this
+specify targets for this task.
+objective.
+OHS&#x27; Landlord Engagement
+Team tracks affordable housing
+How this task is different from Task i
+within the Low Barrier Housing
+and the intention behind separating
+Collective (LBHC). There has
+out 0-30% AMI. Attendees do not feel
+not yet been a dedicated
+that it makes sense for the CoC to be
+inventory on properties for those
+tracking all housing, but rather focus
+earning less than 30% AMI,
+on units that are affordable or could
+since there are very few options
+be affordable with a subsidy.
+under $600 a month beyond
+what is already in the LBHC.
+The Housing Inventory Count is
+The HIC is just a one night snapshot
+conducted each year and
+and is focused on those that report
+captures most of the data
+having dedicated beds.
+needed for this inventory.
+
+a. Create and
+maintain inventories
+of:
+iv. Available Metro properties
+1.2
+
+Housing Division
+
+Housing, OHS
+
+On Track
+
+v. Funding sources
+
+OHS, PEC, Housing
+
+Data/HMIS, CAB,
+SWOP
+
+Q2 2025, Q3
+2025
+
+Early Stages
+
+vi. Support services
+
+OHS, SoC, Data/HMIS
+
+CAB, PEC, SWOP,
+Housing
+
+Q2 2025, Q3
+2025
+
+On Track
+
+Housing, OHS,
+Data/HMIS
+
+SWOP, Housing
+Division
+
+Q4 2025
+
+On Hold
+
+Housing, OHS,
+Data/HMIS, PEC
+
+SWOP, Housing
+Division
+
+Q1 2026
+
+On Hold
+
+Q2 2026, Q3
+2026
+
+On Hold
+
+Identify inventory.
+
+b. Conduct gaps analysis to identify shortfalls in inventories
+
+c. Develop plans and i. Use gaps analyses to prioritize housing and
+service gaps for funding and programming.
+take necessary
+actions to maximize
+inventories
+ii. Review and revise plans on an ongoing
+basis.
+
+Housing, OHS, HPC
+
+Metro&#x27;s Housing Divsion has
+access to this inventory.
+
+Metro’s Planning Department and
+Housing Divsion track available Metro
+properties and a representative from
+that department attends Housing
+Opportunities Committee meetings.
+Chairs wanted clarification on what
+was the intention behind this task and
+should it look at government
+properties beyond just Metro?
+
+The PEC, Housing
+Sources for development and rental
+Opportunities, and OHS have
+subsidies will be apart of the Housing
+talked about inventorying
+Opportunities. HIGH PRIORITY to
+funding sources, but it is not yet
+understand ARPA sunset and CoC
+clear how that information could
+funding risks.
+be best tracked or presented.
+Standards of Care and
+Consider a high priority to ensure that
+Data/HMIS met in July to
+the community has a full
+discuss collaboration on this
+understanding of the funding
+task. Standards of Care is
+landscape in preparation for ARPA
+helping to define &quot;supportive
+funds sunsetting and potential risks to
+services&quot;, including definitions
+CoC funding. This task should be
+for &quot;outreach&quot; and &quot;post housing
+worked on in Quarters 2 and 3 in
+supports&quot;. Data/HMIS will be
+2025 so that a shortfall in inventory
+working on a community survey
+can be completed by the end of the
+to collect information for the
+year.
+inventory.
+Waiting for initial inventories to
+be complete.
+Focus for early 2026 to ensure plans
+are in place before ARPA fund
+sunset. Data &amp; HMIS can help
+Waiting for initial inventories to
+produce Priorities Reports. PEC can
+be complete.
+work on ensuring the CoC funding
+competition is designed to reflect
+community priorities.
+Waiting for initial inventories to
+be complete.
+
+Continuum of Care Strategic Plan Tracker (Last Updated 8/5/25)
+OBJECTIVE DESCRIPTION
+
+ACTIVITIES
+
+TASKS
+
+a. Incentivize HMIS participation for providers through additional
+funding, reporting, and increased community coordination.
+
+RESPONSIBLE
+
+CONSULT
+
+TIMELINE
+
+STATUS
+
+OHS
+
+PEC, Data/HMIS
+
+On Track
+
+b. Require HMIS participation for funding opportunities, including those
+OHS
+from governmental, faith-based, and philanthropic entities.
+
+PEC, Data/HMIS
+
+On Track
+
+c. Reduce barriers to HMIS participation by working with HMIS vendor
+OHS
+to conduct regular imports of agency data into HMIS when possible.
+
+Data/HMIS
+
+On Track
+
+UPDATES
+OHS continues to add and
+promote incentives for HMIS
+participation
+
+OHS requires participation for
+their grantees
+
+NOTES
+
+Determine indicators of success
+Need strategies for requiring
+participation beyond government
+funded projects
+
+Import opportunities were added
+to the HMIS Policies and
+Procedures Manual this spring. What is the ideal end result?
+OHS has been working on
+importing the Mission&#x27;s data.
+Data/HMIS Committee outline
+indicators of success and steps to be
+taken.
+Continue to work on how to make
+HMIS reports more useful for the
+community. Data &amp; HMIS can have a
+strategic conversation around what
+data and reporting might be needed to
+move conversations forward. Create
+Local Performance Measures
+Report. Start to outline what data
+would need to be pulled. Ask Data
+&amp; HMIS team to create a rough
+outline of local performance
+measures (covering the things
+noted at the April meeting) by the
+July meeting. Go based on
+committee asks.
+
+1.3
+
+Outline a plan to improve
+data collection, analysis, and
+presentation for all
+populations.
+
+d. Ensure CoC leadership and committee chairs understand data
+available through HMIS, potential use cases for their work, and
+strategies for data-driven decision making.
+
+Data/HMIS, OHS
+
+All Chairs, HPC
+
+Q3 2025
+
+Early Stages
+
+Try to find out what data committees
+and CoC leadership want. What do
+committees need and help them
+understand how to access data?
+Discuss with All Chairs and
+General Membership. Understand
+what data is needed and for what
+purpose.
+
+The Data &amp; HMIS Oversight
+Committee has discussed
+establishing local performance
+measures and improving
+awareness of data across the
+CoC. There have also been joint
+Any HMIS user can pull project level
+committee meetings to work on
+reports, but it isn&#x27;t user friendly.
+consolidating data requests.
+Potentially utilize Stella P.
+
+Present a starting point and then
+gather feedback from Chairs and the
+General Membership to understand
+what needs to be tracked regularly.
+Find out what issues data is most
+needed for. Inform the public and
+chairs for how to request data or view
+it on their own.
+Use cases and strategies is getting
+into training. HMIS team could maybe
+have examples on hand to show
+people how data can be used to make
+decisions.
+Can the OHS team move into
+SharePoint data requests. There is a
+google form on the website for HMIS
+data requests. Raquel pull data
+requests from committees.
+
+a. Commit to ensuring that people-first language and actions are
+central to all metrics.
+i. Number of homeless persons.
+
+b. Provide quarterly
+report on identified
+
+HPC, Data/HMIS
+
+Initiatives Efficiency,
+GM
+
+Define Tasks
+
+OHS
+
+Data/HMIS, CAB,
+SWOP
+
+On Track
+
+Unclear what actionable steps
+need to be taken when it comes
+to people first language, other
+than being mindful in reporting.
+Included in monthly HMIS data
+reports
+
+OHS provides monthly reports on
+number of homeless persons, length
+of time people remain homeless, and
+
+Continuum of Care Strategic Plan Tracker (Last Updated 8/5/25)
+OBJECTIVE DESCRIPTION
+
+ACTIVITIES
+
+TASKS
+
+1.4
+
+iii. The extent to which persons who exit
+homelessness to permanent housing
+destinations return to homelessness.
+
+OHS
+
+Data/HMIS, CAB,
+SWOP, SoC, Housing,
+PEC, HPC
+
+OHS
+
+Data/HMIS, CAB,
+SWOP, SoC, Housing,
+PEC, HPC
+
+v. Newly created housing units focused on
+those making 0-30% AMI
+
+c. Set specific short and long-term goals for the metrics in this plan,
+including a universal reduction goal, and review and adjust annually
+based on data.
+
+HPC, Data/HMIS,
+CAB, SWOP, SoC,
+Initiatives Efficiency, All
+PEC, GM
+Chairs
+
+d. Create and share public-facing dashboards of HUD System
+Performance Measures, Point in Time Count, and Housing Inventory
+Count.
+
+OHS
+
+Mobilize community partners
+and maximize funding to
+serve all populations.
+
+iii. Engage with culturally-specific programs
+and organizations to ensure services and
+housing opportunities better reflect the needs
+and preferences of people experiencing
+homelessness.
+
+a. Mobilize community
+iv. Work with mainstream systems serving
+partners.
+vulnerable Nashvillians (including corrections,
+foster care, and healthcare) to ensure they do
+not exit people to homelessness.
+
+TIMELINE
+
+Data/HMIS, CAB,
+OHS, Housing Division SWOP, SoC, Housing,
+PEC, HPC
+
+i. Partner with the Metro Planning Department,
+Housing Division, Office of the Mayor, Planning
+and Zoning Commission, and MDHA to better HPC, OHS
+align local priorities and funding to address this
+effort.
+ii. Increase formal collaboration among existing
+partner agencies and individuals through
+HPC, OHS
+memoranda of understanding (MOUs), shared
+investments, and dedicated staff time.
+
+2.1
+
+CONSULT
+Data/HMIS, CAB,
+SWOP, SoC, Housing,
+PEC, HPC
+
+OHS
+
+b. Provide quarterly
+report on identified
+iv. Successful placements in permanent
+metrics to all CoC
+housing
+stakeholders, with all
+data disaggregated, to
+include HUD System
+Performance
+Measures
+
+Establish effective goals and
+metrics to report on strategic
+homelessness initiatives.
+
+RESPONSIBLE
+
+ii. Length of time persons remain homeless.
+
+STATUS
+
+Included in monthly HMIS data
+reports
+
+Early Stages
+
+Included in the Systems
+Performance Measures (SPM).
+OHS is working on creating
+project-level reports quarterly.
+
+On Track
+
+Included in monthly HMIS data
+reports
+
+Early Stages
+
+Q2 2025, Q3
+2025
+
+UPDATES
+
+On Track
+
+Off Track
+
+CAB, Data/HMIS
+
+Early Stages
+
+Executive, PEC, CAB,
+Housing
+
+On Track
+
+Executive, PEC, CAB
+
+Define Tasks
+
+HPC, OHS
+
+Executive, PEC, CAB,
+Initiatives Efficiency,
+SoC, N &amp; M
+
+On Track
+
+HPC, OHS
+
+Executive, PEC, SoC
+
+Define Tasks
+
+NOTES
+
+OHS provides monthly reports on
+number of homeless persons, length
+of time people remain homeless, and
+placement into permanent housing.
+OHS will need to work to further
+disaggregate the data, in coordination
+with relevant committees. OHS and
+the Housing Division track affordable
+housing units.
+
+Affordable gap loan units have
+been included in the ARPA
+reports. Housing Opportunties
+and OHS would need to
+determine how to identify and
+track other properties. Reports
+are provided on Low Barrier
+Housing Collective unit
+availability monthly, however,
+there has not been a
+comprehensive quarterly report
+on units for those making 0-30%
+AMI.
+Discussed at the HPC Retreat,
+Initiatives Efficiency will take the lead
+but has not yet been worked on
+with support from Data/HMIS
+within the CoC. Data/HMIS
+Oversight. Data &amp; HMIS Oversight
+discussed briefly universal
+could focus on universal reduction
+reduction goals, but was not
+goals and reports to track key metrics.
+sure how to set that
+appropriately considering there
+Ask HPC to define the reduction
+won&#x27;t be a good baseline until
+goals. Give the HPC data to inform
+the Mission&#x27;s data has been fully
+their goal setting. Present trends.
+incorporated.
+CAB lean in to make sure dashboards
+Stella P can provide some of
+are digestible and understood by folks
+this data in the interim. OHS has
+with lived experience
+informed committees for how to
+access Stella P, but not yet the
+Built for Zero (TA working on CE for
+broader community. OHS
+veteran and family homelessness produces reports for the
+reports of inflow and outflow) &amp; Stella
+Systems Performance
+P (HMIS data - returns, exit to
+Measures, PIT, and HIC, but
+housing, length of time homeless).
+has not yet created dedicated
+Access to Stella P. Create something
+dashboards.
+similar.
+The HPC is beginning to dive
+There is a need for the community to
+into the Unified Housing
+learn more about the Unified Housing
+Strategy. MDHA and the
+Strategy and to improve information
+Housing Division attend many
+sharing from partner agencies with
+CoC meetings.
+the CoC.
+More clarification is needed to
+determine what is a priority for
+The HPC should guide this strategy.
+establishing formal partnerships.
+Nominating &amp; Membership is
+working with OHS on targeted
+recruitment. Unsure how to
+determine when this task has
+been completed since there are
+not targets.
+OHS and Data/HMIS Oversight
+are looking into getting the
+Behavioral Care Center access
+to HMIS. There have been many
+conversations connected to the HPC and OHS to review existing
+collaboration with mainstream
+SWOP committee regarding
+medical respite and healthcare services provider. Potentially host a
+concerns. The state-wide Youth workshop with service providers to
+discuss homelessness prevention.
+Action Board is working on
+collaborating with similar boards
+for foster youth. It could be
+helpful to further define this task
+and create metrics of success.
+
+a. Mobilize community
+partners.
+
+Continuum of Care Strategic Plan Tracker (Last Updated 8/5/25)
+OBJECTIVE DESCRIPTION
+
+2.1
+
+ACTIVITIES
+
+Mobilize community partners
+and maximize funding to
+serve all populations.
+
+b. Maximize funding
+sources
+
+a. Focus on ending
+chronic
+homelessness.
+
+TASKS
+
+RESPONSIBLE
+
+CONSULT
+
+TIMELINE
+
+STATUS
+
+v. Mobilize and align resources to strengthen
+prevention and diversion programs, and
+integrate diversion training into the system,
+including shelters, outreach teams, and
+Coordinated Entry access points.
+
+HPC, OHS
+
+i. Engage faith-based, recovery, healthcare,
+and mainstream employment partners to
+expand the spectrum of services and funding.
+
+HPC, OHS, PEC, N &amp;
+M
+
+Define Tasks
+
+ii. Partner with philanthropic organizations,
+collective impact funding groups, and local
+corporations to provide ongoing funding and
+encourage the braiding of resources for
+community priorities.
+
+HPC, OHS, N &amp; M,
+PEC
+
+Define Tasks
+
+iii.
+Work with Metro departments to
+maximize inventory by simplifying and
+incentivizing institutional approval of 0-30%
+AMI housing and to preserve existing
+affordable housing stock.
+
+HPC, OHS, Housing
+
+Housing Division
+
+Early Stages
+
+i. Expand inventory for those experiencing
+chronic homelessness by incentivizing deeply
+affordable rehabilitated units and new builds,
+permanent supportive housing, and tenantbased rental assistance.
+
+Housing, OHS
+
+SWOP, CAB, Veterans,
+Q4 2025
+PEC
+
+Define Tasks
+
+ii. Increase the number of Housing Choice
+Vouchers accessed by people experiencing
+chronic homelessness.
+
+Housing, OHS
+
+SWOP, CAB, Veterans
+
+On Hold
+
+Executive, PEC,
+SWOP, CE, CAB, SoC
+
+Early Stages
+
+UPDATES
+NOTES
+The community continues to have
+OHS is involved in prevention
+ongoing conversations about
+conversations across the city.
+prevention and diversion, but
+SWOP added prevention into
+dedicated strategies will be needed
+their scope. CE Oversight talked along with resources to expand
+about incorporating prevention interventions. This item was marked
+and diversion into the CE
+as early stages, but needs more
+Policies and Procedures
+traction and measurable targets.
+Manual, but hesitated due to the Potentially lean on SWOP, CE, and
+lack of funds/programming to
+the Initiatives Efficiency committee.
+address those needs.
+More will be known once there is an
+inventory of resources.
+There is an opportunity to coordinated
+OHS is actively engaging with
+what is being offered and have an
+the partners listed, however,
+organized plan for how to create
+there is not yet a communitystrong partnerships and prepare for
+wide effort.
+potential shortfalls in other resources.
+There have been many
+Connect to other activities related to
+discussions about engaging the
+assessing funding needs and working
+philanthopic community, but
+on targeted interventions to fill gaps.
+there has not yet been a
+This activity will be more feasible
+collective conversation
+once the inventory of funding is
+regarding the CoC&#x27;s approach
+completed.
+and efforts to braid resources.
+Unified Housing Strategy was
+released, which will prompt further
+Housing Opportunities
+collaboration on specific housing
+Committee is aware of this task,
+initiatives. Housing Opportunities
+but is unclear on how to
+Committee will lead this effort,
+contribute. HPC is beginning to
+however, there will need to be a
+dive into the Unified Housing
+dedicated plan for maximizing deeply
+Strategy.
+affordable inventory and setting
+reasonable targets.
+Attendees shared there will need to
+be an assessment of housing
+inventory, needs, and gaps, before
+creating a dedicated plan for
+expanding what is available. This task
+will need to be tied into efforts to
+research effective program and
+funding models. Attendees suggested
+that the first step should be for OHS,
+the Performance Evaluation
+Needs dedicated action plans
+Committee, and Housing
+and probably will require
+Opportunities to meet to discuss
+information from the housing
+funding needs. The focus of that
+inventories.
+conversation should be to map the
+resources and funding we have vs
+what is missing or limited. From there,
+there will be a need to define to what
+end is expansion needed, at what
+rate, and with what housing models.
+This work should begin in Quarter 4,
+after the inventory of funding and
+housing.
+When this strategy was drafted there
+was an abundance of vouchers that
+were underutilized. That dynamic has
+shifted significantly. Now, the majority
+This task is both “Done”
+of vouchers are on pause and the
+because we have fully
+community is grappling with not
+maximized voucher utilization,
+having enough subsidies. Attendees
+but is also “On Hold” until there
+suggested for this task to shift to look
+is a better understanding what
+at the need for subsidies generally
+can be done to expand
+and not focus solely on Housing
+subsidies and federal changes
+Choice Vouchers. It was suggested to
+with Section 8.
+look across all HCV dashboards,
+assess how many and what types of
+subsidies are needed, and then
+create dedicated strategies.
+
+Continuum of Care Strategic Plan Tracker (Last Updated 8/5/25)
+OBJECTIVE DESCRIPTION
+
+ACTIVITIES
+
+a. Focus on ending
+chronic
+homelessness.
+
+2.2
+
+Work towards ending all
+homelessness.
+
+b. Implement a
+“targeted
+universalism”
+approach that
+promotes a universal
+reduction goal with
+tailored solutions for
+specific
+subpopulations.
+
+TASKS
+
+iii. Increase the number of SOAR programs in
+the city to increase income for people
+experiencing homelessness with disabling
+conditions.
+
+RESPONSIBLE
+
+OHS
+
+CONSULT
+
+TIMELINE
+
+STATUS
+
+SWOP, CAB, Veterans
+
+On Track
+
+iv. Ensure access to post-housing support
+services for all individuals exiting
+Housing, OHS
+homelessness by expanding partnerships with
+behavioral health treatment services.
+
+SWOP, CAB, Veterans Q4 2025
+
+On Track
+
+v. Build a systematic approach for people to
+move out of permanent supportive housing
+when they are ready.
+
+Housing, OHS, SoC
+
+SWOP, CAB, Veterans
+
+i. Work with CoC stakeholders to develop and
+adopt a targeted universalism framework.
+
+HPC, Initiatives
+Efficiency, Data/HMIS,
+OHS
+
+Initiatives Efficiency
+
+Q2 2025, Q3
+Define Tasks
+2025, Q4 2025
+
+Off Track
+
+UPDATES
+
+NOTES
+Now focus on sustainability after
+ARPA sunset. Hospital partnerships
+will also be important. Biggest barrier
+is funding at this time. SAMHSA
+usually only focuses on mental health
+The Contributor and Park Center state hospital contracts. Two SOAR
+have expanded with ARPA
+conselors at Sherriff&#x27;s Office - but
+funds. The CoC has not yet
+there are barriers to following up once
+defined what else needs to be
+released. Improve coordination when
+done for this task or how to
+people leave programs. Free for
+address sustainability for SOAR anyone to get SOAR trained, but
+programs funded through ARPA. funding for staffing is critical to avoid
+overburdening other providers. State
+SOAR and local lead meetings where
+they discuss barriers to SOAR. About
+to release an RFP for the next 5 years
+for SOAR.
+TRACK INVENTORY FIRST. We
+know how - need to figure out
+priorities. FUNDING is important here.
+Recertification and maintainance of
+HCVs may be a way to continue this
+work. Focus on retention for HCVs
+OHS has funded post-housing
+and other vouchers. Supportive
+support services for individuals
+service continuation - need to outline
+exiting homelessness, but not at
+help for recertification beyond when
+the scale to serve every person
+folks gradaute from supportive
+exiting homelessness. The
+services. Phase out support for those
+supportive services inventory
+who can eventually do it
+will inform additional needs for
+independently. OHS landlord
+post-housing support.
+engagement team is trying to get
+information from MDHA on vouchers
+that are approaching recertification.
+Tenant education and onsite
+recertfication. How do we leverage
+HMIS for tracking expirations.
+Communities across the country are
+grappling with what a successful
+Move On strategy looks like. A
+suggestion was made to look at
+progress in other communities to
+avoid re-inventing the wheel.
+OHS is looking into potential
+Additionally, there will be a need to
+experts on Move On strategies
+determine how to respond
+that could present or share
+dynamically with changing federal
+resources on the topic.
+program expectations, including shifts
+away from Housing First. The OHS
+Planning and Research Team can
+start to look into this. This task should
+be a focus for Quarters 2 through 4 of
+2025.
+Connect with Built for Zero and other
+national partners to educate the
+community on functional zero and
+targetted universalism. From there,
+Initiatives Efficiency will work on
+targetted universalism strategies for
+subpopulations, with support from
+Built for Zero presented at the
+Data/HMIS for data and research.
+June 4th Symposium. OHS is
+Universal goals. Targetted
+looking into additional
+strategies.
+opportunities to collaborate.
+
+Potentially explore data that may
+need to be collected or analyzed to
+inform targetted strategies. Data &amp;
+HMIS is ready for guidance from
+Initiative Efficiency on specific
+demographic data that may be need.
+ii. Identify targeted solutions based on the
+structures, cultures, and geographies of groups HPC
+that face unique barriers.
+
+Initiatives Efficiency
+
+Define Tasks
+
+Needs to be further defined and
+likely connected to trainings and
+conversations about targetted
+universalism.
+
+b. Implement a
+“targeted
+universalism”
+approach that
+promotes a universal
+reduction goal with
+tailored solutions for
+specific
+ACTIVITIES
+subpopulations.
+
+Continuum of Care Strategic Plan Tracker (Last Updated 8/5/25)
+OBJECTIVE DESCRIPTION
+
+TASKS
+
+RESPONSIBLE
+
+iii. Increase the number of mainstream housing
+resources accessed by people experiencing
+Housing, OHS
+homelessness and encourage a local
+homelessness preference at MDHA.
+
+2.3
+
+Maximize community wide
+HMIS data collection,
+sharing, and use.
+
+CONSULT
+
+TIMELINE
+
+STATUS
+
+Initiatives Efficiency
+
+On Track
+
+a. Onboard all homeless service providers into HMIS.
+
+Data/HMIS, OHS
+
+PEC, N &amp; M
+
+On Track
+
+b. Create strategy for onboarding programs that provide services to
+people experiencing homelessness in non-homeless service sectors
+into HMIS, including healthcare, recovery, and re-entry, and K-12
+education.
+
+Data/HMIS
+
+PEC, N &amp; M
+
+Early Stages
+
+c. Focus on using HMIS data to improve system performance through
+monitoring program and community-wide goals, and making dataData/HMIS, OHS
+based recommendations to funders, HPC, Metro Council, and city
+leadership.
+
+PEC, Executive
+
+Early Stages
+
+d. Improve data sharing and information exchange to facilitate
+continuity of care across healthcare, corrections, K-12 education, and
+child welfare.
+
+Data/HMIS, OHS
+
+PEC, N &amp; M
+
+Off Track
+
+e. Consistently evaluate homelessness data to ensure fair service
+delivery for all sub-populations.
+
+Data/HMIS, OHS
+
+PEC, Initiatives
+Efficiency
+
+Off Track
+
+UPDATES
+NOTES
+This task may need to be
+revised to focus on innovative
+Clarify mainstream housing resources
+strategies (e.g. non-traditional
+subsidies) that may address the and determine how much resources
+same need. This portion of the need to be increased. There also
+task should be considered “On needs to be clarify what is a
+mainstream housing resources. If it is
+Hold” or “Off Track”. The
+referencing Housing Choice
+Homeless Preference
+Vouchers, we have fully maximized
+component of this task is “On
+that resource as a community and
+Track” as the Housing
+MDHA is applying for more, but
+Opportunities Committee has
+additional strategies will be needed.
+drafted a request and OHS is
+actively engaging with MDHA on
+the subject.
+OHS does the literal onboarding
+for all HMIS participating
+Data/HMIS will evaluate the process
+agencies. Data &amp; HMIS has not
+and work to address barriers for
+had a dedicated conversation
+provider participation. Both will work
+yet on addressing barriers for all
+on recruitment.
+homeless service providers to
+participate.
+Targets need to be specified.
+Data/HMIS will specify recruitment
+OHS created a tracker of all
+targets for non-homeless service
+CoC member agencies that
+providers. Create a tracker for HMIS
+indicates which ones participate particpating organziations and
+in HMIS.
+programs.
+OHS is working on targetted
+reports to regularly track
+systems performance.
+Data/HMIS will need to
+determine what additional data
+is needed, recommendations to
+make to key stakeholders, and
+effective reporting.
+OHS and Data/HMIS are
+currently working on addressing
+Determine who is missing in HMIS
+barriers for the Behavioral Care
+and meet with those partners to
+Center, but there has not been
+address barriers and identify
+conversations about data
+opportunities for data sharing.
+sharing and addressing barriers
+more broadly.
+Data &amp; HMIS needs to outline
+important data to track for
+subpopulations and work with
+the OHS team on reports.
+
+Continuum of Care Strategic Plan Tracker (Last Updated 8/5/25)
+OBJECTIVE DESCRIPTION
+
+ACTIVITIES
+
+TASKS
+
+RESPONSIBLE
+
+CONSULT
+
+a. Facilitate multi-directional education to learn from and reach
+individuals with lived experience, agencies, media, government, and
+the Nashville community at large.
+
+HPC, OHS, Initiatives
+Efficiency, CAB
+
+CAB, N &amp; M, GM
+
+Off Track
+
+b. Communicate strategic plans goals and clear community priorities
+to stakeholders, including individuals with lived experience, advocacy
+groups, governmental entities, faith-based communities, and
+philanthropic and business sectors.
+
+HPC, OHS
+
+CAB, GM, Executive
+
+Off Track
+
+c. Bolster information and referral services so that accurate and useful
+HPC, OHS, CE, CAB
+information is provided to people experiencing homelessness.
+
+2.4
+
+Develop an ongoing, robust,
+and transparent
+communications strategy to
+advance collaborative efforts
+to end homelessness.
+
+TIMELINE
+
+STATUS
+
+Off Track
+
+UPDATES
+
+NOTES
+This activity still feels off track to the
+chairs. There is a need to amplify the
+urgency of the need for funding and
+collaborative work. As a community
+we need to improve how we share the
+story of homelessness and homeless
+services. Need to clarify what partners
+need to be more involved (e.g. easier
+to tell the story based on the
+audience). Put together a messaging
+toolkit and use shared language. This
+should be a priority once an inventory
+of funding and resources has been
+completed to prepare to engage nontraditional funders. How can we better
+amplify one another&#x27;s efforts, highlight
+shared concerns, create public
+dashboards, and align on specific
+This task needs a dedicated
+asks. A suggestion was to offer
+action plan to understand
+workshops and training on marketing,
+targets and implementation
+which is not a traditional skill in
+strategies. OHS is looking into
+homeless services. The Initiatives
+hosting a workshop for
+Efficiency Task Force will take the
+communications and
+development teams from partner lead on this. Potentially work on
+something similar to the 100 Days
+agencies.
+Challenge for Family Homelessness.
+Another suggestion was to ensure
+that messaging is focused on
+reaching those experiencing
+homelessness first to ensure they are
+included in the process and
+conversation. Compensation should
+be provided to those with lived
+experience who helping as
+ambassadors, trainers, messengers,
+etc. It was discussed to potentially
+look at barriers to compensation as a
+part of this strategy. A suggestion was
+made to have a workshop for CoC
+partners to come together to figure
+out how to make compensation
+possible.
+This activity will need to be
+revisited once the Strategic Plan
+has been cleaned up and is
+more actionable.
+Needs dedicated strategies.
+CAB is working on creating
+Connect to the previous suggestion of
+Resource Fairs to help increase leaning on people with lived
+awareness of and connection to experience to ensure appropriate
+resources for those still
+messaging.
+experiencing homelessness.
+
+Continuum of Care Strategic Plan Tracker (Last Updated 8/5/25)
+OBJECTIVE DESCRIPTION
+
+2.4
+
+ACTIVITIES
+
+TASKS
+
+RESPONSIBLE
+
+CONSULT
+
+TIMELINE
+
+STATUS
+
+Develop an ongoing, robust,
+and transparent
+communications strategy to
+advance collaborative efforts
+to end homelessness.
+
+d. Build capacity, train, and support natural points of contact to
+connect people experiencing homelessness to coordinated entry and
+available resources.
+
+CE, SWOP, CAB, OHS
+
+e. Generate community energy for ending homelessness by
+celebrating big and small wins through press releases, public
+dashboards, and an annual CoC report/newsletter.
+
+All Chairs, HPC, OHS,
+Data/HMIS
+
+Off Track
+
+CAB, N &amp; M
+
+Q4 2025
+
+Off Track
+
+KEY
+All Chairs
+
+All Continuum of Care Chairs
+
+Executive
+GM
+HPC
+
+Executive Committee
+General Membership
+Homelessness Planning Council
+
+Shelter, Weather, Outreach, and Prevention
+Committee
+Metro Office of Homeless Services
+Standards of Care Committee
+Housing Opportunities Committee
+
+SWOP
+OHS
+SoC
+Housing
+
+UPDATES
+
+NOTES
+Need to specify goals for expanding
+Coordinated Entry access. Potentially
+have a workshop with people with
+lived experience to identify barriers to
+access and opportunities to improve
+connection to services. Assess how to
+reach people with specific barriers (e.
+g. phones, disabilities, on the streets).
+This should be a priority for the CE
+Oversight Committee once the CE
+Manual is complete. AN additional
+strategy should be to better educate
+the public on access points (e.g. How
+To Help Your Neighbor Campaign).
+Improve awareness of in-reach
+opportunities and inform organizations
+that don&#x27;t use HMIS on how to
+connect folks experiencing
+homelessness to resources and the
+CE process. There also need to be an
+effort to streamline people towards
+Need to specify what action
+the organizations that have the
+steps need to be taken and
+resources or staff to do CE
+better divide up responsibilities. assessments. To do so, the
+Coordinated Entry Oversight has community will need to better
+worked on improving the Access understand what organizations can
+section of the CE Policies and
+and cannot do. Regarding connection
+Procedures Manual and is
+to resources beyond CE, there will be
+working with OHS on more
+a need to better inform staff about
+informational materials.
+where to make referrals to. The
+Standard of Care Committee plans to
+outline best practices for referrals,
+however, resource availability is
+constantly changing and can be
+difficult for service providers to help
+their clients navigate. It could be
+helpful to focus on who is a
+&quot;placement provider&quot; or can help with
+housing navigation. Overall, there is a
+need to make the process more user
+friendly and have real time updates
+for when programs change.
+Nominating &amp; Membership Committee
+can potentially work on tracking who
+is providing specific services, as they
+already have updated the
+Membership Form to capture more
+information about what organizations
+provide. An HPC member noted that
+this task feels more like systems work
+and may best be led by OHS.
+Amplify the urgency of the need for
+funding and collaborative work.
+Improve how we tell the story of
+homelessness and homeless
+services. Cater messaging to specific
+Need to better delegate action
+audiences. Create a messaging toolkit
+steps and responsibilities. OHS
+and collaborate with partner
+will need more clarity on what
+communications and development
+needs to be included in these
+teams. This should be a top priority
+types of communication.
+once a funding inventory is complete.
+Data and HMIS Oversight Committee
+will help determine what needs to be
+highlighted in dashboards and
+reports.
+
+Continuum of Care Strategic Plan Tracker (Last Updated 8/5/25)
+OBJECTIVE DESCRIPTION
+CAB
+N&amp;M
+Data/HMIS
+
+ACTIVITIES
+Consumer Advisory Board
+Nominating &amp; Membership Committee
+Data &amp; HMIS Oversight Committee
+
+CE
+
+Coordinated Entry Oversight Committee
+
+PEC
+
+Performance Evaluation Committee
+
+TASKS
+
+RESPONSIBLE
+CONSULT
+Veterans Workgroup
+Initiatives Efficiency Ad Hoc Task Force
+Governance Charter Committee
+Metro Planning Department Affordable Housing
+Division
+Youth Action Board
+
+TIMELINE
+
+STATUS
+Veterans
+Initiatives Efficiency
+Charter
+
+Housing Division
+YAB
+
+UPDATES
+
+NOTES
+
+</pre>

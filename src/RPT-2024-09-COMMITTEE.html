@@ -1,0 +1,367 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>HPC: Continuum of Care Updates, September 2024</title><style>.lg{display:inline-flex;align-items:center;justify-content:center;position:relative;width:18px;height:18px;border-radius:4px;background:var(--box);border:1px solid var(--line);margin-right:6px;vertical-align:-4px;flex:none;overflow:hidden}.lg:before{content:attr(data-m);font-size:8.5px;font-weight:700;color:var(--mut)}.lg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}:root{--bg:#fff;--fg:#1c1c1e;--mut:#66666e;--line:#d8d8de;--acc:#6b3fa0;--rule:#b3261e;--box:#f6f6f8}
+@media(prefers-color-scheme:dark){:root{--bg:#141416;--fg:#e8e8ea;--mut:#a0a0a8;--line:#34343a;--acc:#b99be0;--rule:#e5736b;--box:#1e1e22}}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,sans-serif;margin:0 auto;max-width:760px;padding:32px 20px 80px}
+a{color:var(--acc)}h1{font-size:26px;line-height:1.25;margin:0 0 6px}.mut,small{color:var(--mut)}
+ol{list-style:none;padding:0 0 0 22px;margin:0;border-left:2px solid var(--line)}li{position:relative;margin:0 0 34px}
+li:before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+li.future:before{background:var(--bg);border:2px solid var(--acc);width:8px;height:8px}
+h2.y{font-size:14px;color:var(--mut);margin:36px 0 14px;letter-spacing:.06em}time{font-size:13px;color:var(--mut)}h3{font-size:17px;margin:2px 0 8px}
+blockquote{margin:8px 0;padding:8px 12px;border-left:3px solid var(--rule);background:var(--box);font-size:14px;overflow-wrap:anywhere}
+blockquote .c{color:var(--mut)}mark{background:transparent;color:var(--fg);font-weight:600}footer{font-size:13px;margin-top:6px;color:var(--mut)}
+nav{margin:16px 0}button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:14px;padding:3px 12px;margin:0 6px 6px 0;cursor:pointer}button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+pre{white-space:pre-wrap;font:14px/1.6 system-ui;overflow-wrap:anywhere}pre mark{font-weight:400;background:#e9def7;color:#1c1c1e}pre mark:target{background:#ffe58a;outline:2px solid var(--rule)}mark{scroll-margin-top:40vh}.sum{margin:4px 0 8px}.who{margin:0 0 8px}button.p{color:var(--fg);text-align:left}button.p b{font-weight:600;color:var(--acc)}button.p span{color:var(--mut)}button.p.on{border-color:var(--acc);background:var(--acc)}button.p.on b,button.p.on span{color:#fff}
+.s{font-size:20px;margin:28px 0 8px}button.play{font:inherit;font-size:13px;font-weight:600;border:1.5px solid var(--acc);color:var(--acc);background:var(--bg);border-radius:999px;padding:2px 12px;margin:2px 4px 2px 0;cursor:pointer}button.play:hover{background:var(--acc);color:#fff}details.arc{margin:8px 0}details.arc summary{cursor:pointer;font-weight:600}details.arc table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:6px}details.arc th{text-align:left;width:24%;vertical-align:top;padding:5px 8px;border:1px solid var(--line);background:var(--bg);font-weight:600}details.arc td{padding:5px 8px;border:1px solid var(--line)}a.arcj{display:block;margin:0 0 3px}.gap{color:var(--mut);font-style:italic}.tg{border-left:4px solid var(--line);padding:2px 0 2px 12px;margin:10px 0}.tg>button.t.big{font-size:17px;font-weight:600}.tg>p{margin:2px 0 6px;font-size:13px}details.subs{margin:4px 0 2px}details.subs>summary{cursor:pointer;font-size:13px;color:var(--mut)}details.subs>p{margin:4px 0 6px;font-size:13px}.tg .threads button.t.big{font-size:13px}.threads{display:flex;flex-wrap:wrap}button.t.big{font-size:15px;padding:6px 14px}button.t span{color:var(--mut)}button.t.on{background:var(--acc);border-color:var(--acc);color:#fff}button.t.on span{color:#fff}.tags button{font-size:11px;padding:1px 8px}
+.tp{background:var(--box);border-radius:10px;padding:12px 16px;margin:8px 0}ul.spine{padding-left:18px}ul.spine li{margin:0 0 10px}ul.spine li:before{display:none}
+
+
+
+details.cast{border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:20px 0}details.cast>summary{font-size:18px;cursor:pointer}
+
+
+
+blockquote.shot img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+</style><style>details.fixed{margin:6px 0;font-size:13px;color:var(--mut)}details.fixed>summary{cursor:pointer;display:inline-block;border:1px solid var(--rule);color:var(--rule);border-radius:99px;padding:1px 10px;font-weight:600;font-size:12px;list-style:none}details.fixed>summary::-webkit-details-marker{display:none}details.fixed ul{margin:6px 0 0;padding-left:18px}details.fixed li{position:static;margin:0 0 4px}details.fixed del{color:var(--mut);text-decoration-color:var(--rule)}</style><p><a href="../index.html">← timeline</a></p><h1>HPC: Continuum of Care Updates, September 2024</h1><p class="mut"><small>Text taken from the saved copy. Fingerprint (SHA-256) 62b0bb98bfb5e0ee65a0a595c6a25db953ae65293f88fbaf16149521b41550dd</small></p><pre>Nashville-Davidson County Continuum of Care Updates
+SEPTEMBER 2024
+GENERAL MEMBERSHIP
+FACILITATOR TBD (this role was recently established in the Charter; Ingrid McIntyre
+has been functioning as the informal facilitator for years)
+NEXT
+October 17, 2024
+MEETING
+Nashville Rescue Mission Men’s Campus (639 Lafayette St)
+DESCRIPTION The General Membership is made up of individuals and organizations who
+are members of the Continuum of Care. The General Membership meets
+on a semi-annual basis to share updates, explore opportunities for
+collaboration, elect representatives to serve on the HPC, and designate the
+Collaborative Applicant (CA), Coordinated Entry (CE), and Homeless
+Management Information System leads.
+UPDATES
+
+•
+
+The September General Membership meeting was postponed to
+October to avoid conflicts with the state-wide All CoC Grantees
+Meeting.
+
+A new diagram
+for the
+Continuum of
+Care’s
+Governance
+Structure was
+created by the
+Office of
+Homeless
+Services to reflect
+recent changes
+made to the CoC
+Charter.
+
+The Office of Homeless Services has updated the Nashville.gov site to create separate pages
+for the:
+• Homelessness Planning Council: https://www.nashville.gov/departments/officehomeless-services/boards/homelessness
+• Continuum of Care: https://www.nashville.gov/departments/office-homelessservices/continuum-care
+• CoC Committees: https://www.nashville.gov/departments/office-homelessservices/continuum-care/committees
+
+1
+
+FACILITATOR
+NEXT MEETING
+DESCRIPTION
+
+GOVERNANCE CHARTER COMMITTEE
+Jeff Gibson, Bass, Berry, &amp; Simms
+TBD
+Reviews the Governance Charter and makes any
+recommendations for change or revision at least annually.
+Develops, recommends and revises as needed any bylaws
+and/or policies and procedures deemed necessary for the
+ongoing operation of the Planning Council and CoC General
+Membership.
+
+UPDATES
+
+•
+•
+
+The General Membership approved revisions to the CoC
+Charter in June.
+Following up on the five additional recommendations.
+
+NOMINATING &amp; MEMBERSHIP
+Grant Winter (Safe Haven) &amp; Ingrid McIntyre (Glencliff UMC)
+TBD (awaiting responses to a Doodle Poll)
+
+FACILITATOR
+NEXT
+MEETING
+DESCRIPTION Recruits and selects qualified candidates for the Homelessness Planning
+Council and presents the nominees to the CoC General Membership as
+requested. Collects and manages membership applications for the CoC
+General Membership and ensures membership policies and practices are
+followed. The committee also leads efforts to recruit, retain, and motivate
+diverse membership participation in the CoC, as well as track attendance.
+UPDATES
+
+•
+•
+•
+
+Recruiting members and looking for a new chair.
+Collecting nominations for the General Membership facilitator
+role.
+Following up on the Governance Charter Committee suggestion to
+establish facilitation procedures for GM meetings.
+
+PERFORMANCE EVALUATION COMMITTEE (PEC)
+FACILITATOR Kerry Dietz, Stranch Law
+NEXT
+Wednesday, September 18 from 4 – 6pm
+MEETING
+Location TBD
+DESCRIPTION Annually prepares scoring matrices for HUD CoC programs, provides
+trainings for potential grant applicants, scores grant applications, and
+presents preliminary ranking of grant proposals to the Planning Council
+for approval.
+UPDATES
+
+•
+
+•
+
+Scored Renewal funding applications in August and will be scoring
+New applications at the next meeting. Once scores are completed
+the committee will rank applications, which will be presented to
+the HPC in October.
+Preparing for a local competition for the CoCBuilds Application.
+
+2
+
+HOUSING OPPORTUNITIES COMMITTEE
+FACILITATOR Jamie Villegas, Homelessness Planning Council
+NEXT
+TBD
+MEETING
+DESCRIPTION Collaborates with local agencies, housing providers, and community
+stakeholders to identify, develop, and expand affordable housing solutions
+for people experiencing homelessness in Nashville.
+UPDATES
+
+CHAIR
+NEXT
+MEETING
+DESCRIPTION
+
+UPDATES
+
+•
+
+DATA &amp; HMIS OVERSIGHT COMMITTEE
+Shanley Deignan, Park Center
+Monday, September 23 from 11am – 12:30pm
+Operation Stand Down TN (1125 12th Ave S)
+Promotes and ensures the collection of quality, comprehensive and
+relevant data about: 1) people experiencing homelessness in
+Nashville/Davidson County; and 2) the efforts of the local Continuum of
+Care (CoC) to address and end homelessness here. Recommends policy
+guidance for the CoC Planning Council on issues related to the
+implementation and use of the Homeless Management Information
+System (HMIS).
+•
+
+•
+
+CHAIR
+NEXT
+MEETING
+DESCRIPTION
+
+UPDATES
+
+In the process of launching, recruiting members, and preparing for
+the first meeting.
+
+<mark id="p3-4533-118">Finalized revisions to the HMIS Policies and Procedures Manual,
+which is now open for public comments until October 4.</mark> After the
+deadline, the committee will review and incorporate relevant
+suggestions, before recommending changes to be voted on by the
+HPC.
+Exploring methodologies for conducting a gaps analysis to assess
+potential needs for services and resources.
+
+POINT IN TIME COUNT SUBCOMMITTEE
+Nathan Scarlett, Mental Health Coop
+Friday, September 20 from 11:30am – 12:30pm
+East Park Community Center (600 Woodland St)
+HUD requires communities across the country to take a census of the
+people who are literally experiencing homelessness on one night during
+the last ten days of January. This is a snapshot of the homeless population
+in Nashville on one night. This committee plans and oversees the annual
+count, and operates as a subcommittee of the Data Committee.
+•
+•
+•
+
+Preparing for the January 2025 PiT Count
+Utilizing HUD’s PiT Count Workplan to establish the methodology
+Determining areas of improvement for volunteer recruitment,
+team assignments, region boundaries, canvassing efforts, etc.
+
+3
+
+SHELTER, WEATHER, OUTREACH &amp; PREVENTION (SWOP) COMMITTEE
+CHAIR
+Ryan Lampa, People Loving Nashville
+NEXT
+Thursday, September 12 from 8:30 to 10am
+MEETING
+Nashville Rescue Mission Women’s Campus (1716 Rosa Parks Blvd)
+DESCRIPTION Coordinates among outreach, shelter, and government providers to ensure
+people living outdoors have the information they need to access shelter
+and services during heat, cold, floods, and other extreme weather
+situations.
+UPDATES
+
+•
+•
+
+Soliciting feedback from community partners and people with
+lived experience to identify potential revisions to the 2022 Outdoor
+Homelessness Strategy.
+Strategizing around capacity concerns for family shelters.
+
+COORDINATED ENTRY (CE) OVERSIGHT COMMITTEE
+CHAIR
+Grant Winter, Safe Haven Family Shelter
+NEXT
+Wednesday, October 2 from 8:30 to 10am
+MEETING
+Safe Haven Family Shelter (1234 3rd Ave S)
+DESCRIPTION Responsible for updating the CE policies and procedures manual,
+determining community priorities for the CE process, ensuring adherence
+to national CE best practices, participating in creative solutions to
+evolving CE needs, and evaluating and supporting the CE lead.
+UPDATES
+
+•
+•
+
+CHAIR
+NEXT
+MEETING
+DESCRIPTION
+
+UPDATES
+CHAIR
+NEXT
+MEETING
+DESCRIPTION
+
+UPDATES
+
+Drafted a one-year timeline for the committee, which includes
+creating a CE assessment, updating the CE Policies and Procedures
+Manual, and supporting improvements to the VISPDAT.
+Working with the OHS CE team to ensure alignment with the core
+team working on the vulnerability assessment retooling.
+
+STANDARDS OF CARE COMMITTEE
+Kenna Hasler, Park Center
+September 17, 2024 from 1 – 2pm
+Location TBD
+Ensures policies and procedures are developed for projects funded by
+HUD CoC and Emergency Solutions Grants (ESG), and aligned with HUD
+requirements, including Coordinated Entry.
+•
+
+In the process of relaunching.
+
+VETERANS WORKGROUP
+Whitney Riddell, VA Tennessee Valley Health Care
+Tuesday, October 8 from 2:30 – 4pm
+Operation Stand Down TN (1125 12th Ave S)
+Works to create a sustainable systems approach that is capable of meeting
+and maintaining the federal criteria and benchmarks to effectively end
+veteran homelessness in Nashville.
+•
+
+Revisiting previous work on the federal criteria and benchmarks
+
+4
+
+CHAIR
+NEXT
+MEETING
+DESCRIPTION
+
+UPDATES
+
+EQUITY &amp; DIVERSITY COMMITTEE
+Alyssa Fernandez, Oasis Center
+Monday, October 7 from 2:30 t0 4pm
+Oasis Center (1704 Charlotte Ave Ste 200, Nashville, TN 37203)
+Evaluates for inequities in homeless services to determine if race,
+ethnicity, stereotypes, and biases influence how assistance is delivered.
+Develops/implements strategies, &amp; identifies resources available, to
+reduce disparities in the homeless system.
+•
+•
+•
+
+Published an Equity &amp; Diversity Resources Page.
+Exploring hosting another Racial Equity Training and identifying
+consultants that could provide technical support to CoC
+organizations.
+Preparing to review racial data for funded agencies to identify
+potential support needs.
+
+YOUTH ACTION BOARD
+CHAIR
+Kobe McClain, I Am Next &amp; Sirena Moon, Thistle Farms
+NEXT
+Thursday, September 12 from 12 – 2pm
+MEETING
+Oasis Center (1704 Charlotte Ave Ste 200, Nashville, TN 37203)
+DESCRIPTION A committee for youth and young adults with lived experience of
+homelessness to homeless youth gain and maintain stability by advocating
+for the community through lived experience.
+UPDATES
+
+•
+•
+•
+•
+
+CHAIR
+NEXT
+MEETING
+DESCRIPTION
+
+UPDATES
+
+Worked with OHS on the submission for the YHDP grant.
+Met with representatives from the MNPS HERO program to
+brainstorm strategies for engaging youth in schools.
+Brainstorming additional initiatives focused around mental health
+and increasing awareness of relevant resources.
+Connecting with YABs across the state.
+
+CONSUMER ADVISORY BOARD (CAB)
+Kennetha Patterson, Vision Heirs Inc
+Wednesday, September 25, 2024 from 9:30 to 11am
+The Contributor (154 Rep John Lewis Way)
+A diverse group of individuals with lived experience of homelessness
+working to provide input on specific CoC matters while addressing
+barriers and establishing an information network for homeless needs and
+resources.
+•
+•
+
+Hosted a listening session in partnership with the Housing
+Division on the Unified Housing Strategy.
+Working on strategic planning and establishing dedicated
+committees (e.g. communication and partnerships).
+
+5
+
+</pre>

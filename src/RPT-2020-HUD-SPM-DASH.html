@@ -1,0 +1,593 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>HUD: HUD CoC System Performance dashboard report, TN-504 Nashville-Davidson County, 2020</title><style>.lg{display:inline-flex;align-items:center;justify-content:center;position:relative;width:18px;height:18px;border-radius:4px;background:var(--box);border:1px solid var(--line);margin-right:6px;vertical-align:-4px;flex:none;overflow:hidden}.lg:before{content:attr(data-m);font-size:8.5px;font-weight:700;color:var(--mut)}.lg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}:root{--bg:#fff;--fg:#1c1c1e;--mut:#66666e;--line:#d8d8de;--acc:#6b3fa0;--rule:#b3261e;--box:#f6f6f8}
+@media(prefers-color-scheme:dark){:root{--bg:#141416;--fg:#e8e8ea;--mut:#a0a0a8;--line:#34343a;--acc:#b99be0;--rule:#e5736b;--box:#1e1e22}}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,sans-serif;margin:0 auto;max-width:760px;padding:32px 20px 80px}
+a{color:var(--acc)}h1{font-size:26px;line-height:1.25;margin:0 0 6px}.mut,small{color:var(--mut)}
+ol{list-style:none;padding:0 0 0 22px;margin:0;border-left:2px solid var(--line)}li{position:relative;margin:0 0 34px}
+li:before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+li.future:before{background:var(--bg);border:2px solid var(--acc);width:8px;height:8px}
+h2.y{font-size:14px;color:var(--mut);margin:36px 0 14px;letter-spacing:.06em}time{font-size:13px;color:var(--mut)}h3{font-size:17px;margin:2px 0 8px}
+blockquote{margin:8px 0;padding:8px 12px;border-left:3px solid var(--rule);background:var(--box);font-size:14px;overflow-wrap:anywhere}
+blockquote .c{color:var(--mut)}mark{background:transparent;color:var(--fg);font-weight:600}footer{font-size:13px;margin-top:6px;color:var(--mut)}
+nav{margin:16px 0}button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:14px;padding:3px 12px;margin:0 6px 6px 0;cursor:pointer}button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+pre{white-space:pre-wrap;font:14px/1.6 system-ui;overflow-wrap:anywhere}pre mark{font-weight:400;background:#e9def7;color:#1c1c1e}pre mark:target{background:#ffe58a;outline:2px solid var(--rule)}mark{scroll-margin-top:40vh}.sum{margin:4px 0 8px}.who{margin:0 0 8px}button.p{color:var(--fg);text-align:left}button.p b{font-weight:600;color:var(--acc)}button.p span{color:var(--mut)}button.p.on{border-color:var(--acc);background:var(--acc)}button.p.on b,button.p.on span{color:#fff}
+.s{font-size:20px;margin:28px 0 8px}button.play{font:inherit;font-size:13px;font-weight:600;border:1.5px solid var(--acc);color:var(--acc);background:var(--bg);border-radius:999px;padding:2px 12px;margin:2px 4px 2px 0;cursor:pointer}button.play:hover{background:var(--acc);color:#fff}details.arc{margin:8px 0}details.arc summary{cursor:pointer;font-weight:600}details.arc table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:6px}details.arc th{text-align:left;width:24%;vertical-align:top;padding:5px 8px;border:1px solid var(--line);background:var(--bg);font-weight:600}details.arc td{padding:5px 8px;border:1px solid var(--line)}a.arcj{display:block;margin:0 0 3px}.gap{color:var(--mut);font-style:italic}.tg{border-left:4px solid var(--line);padding:2px 0 2px 12px;margin:10px 0}.tg>button.t.big{font-size:17px;font-weight:600}.tg>p{margin:2px 0 6px;font-size:13px}details.subs{margin:4px 0 2px}details.subs>summary{cursor:pointer;font-size:13px;color:var(--mut)}details.subs>p{margin:4px 0 6px;font-size:13px}.tg .threads button.t.big{font-size:13px}.threads{display:flex;flex-wrap:wrap}button.t.big{font-size:15px;padding:6px 14px}button.t span{color:var(--mut)}button.t.on{background:var(--acc);border-color:var(--acc);color:#fff}button.t.on span{color:#fff}.tags button{font-size:11px;padding:1px 8px}
+.tp{background:var(--box);border-radius:10px;padding:12px 16px;margin:8px 0}ul.spine{padding-left:18px}ul.spine li{margin:0 0 10px}ul.spine li:before{display:none}
+
+
+
+details.cast{border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:20px 0}details.cast>summary{font-size:18px;cursor:pointer}
+
+
+
+blockquote.shot img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+</style><style>details.fixed{margin:6px 0;font-size:13px;color:var(--mut)}details.fixed>summary{cursor:pointer;display:inline-block;border:1px solid var(--rule);color:var(--rule);border-radius:99px;padding:1px 10px;font-weight:600;font-size:12px;list-style:none}details.fixed>summary::-webkit-details-marker{display:none}details.fixed ul{margin:6px 0 0;padding-left:18px}details.fixed li{position:static;margin:0 0 4px}details.fixed del{color:var(--mut);text-decoration-color:var(--rule)}</style><p><a href="../index.html">← timeline</a></p><h1>HUD: HUD CoC System Performance dashboard report, TN-504 Nashville-Davidson County, 2020</h1><p class="mut"><small>Text taken from the saved copy. Fingerprint (SHA-256) 2d1cf2eee4a353efcc656498665d85046f40edff7103b4e3c72d3095af7c9839</small></p><pre><mark id="p1-0-148">Important Notes About This Data:This report is based on information provided to HUD by Continuums of Care (CoCs) in the fiscal year 2020 application</mark> for CoC Homeless Assistance Programs.
+HUD has conducted a limited data quality review but has not independently verified all of the information submitted by each CoC. The reader is therefore cautioned that since compliance with these
+standards may vary, the reliability and consistency of the Housing Inventory and Homeless Count data may also vary among CoCs. Additionally, a shift in the methodology a CoC uses to count the
+homeless may cause a change in homeless counts between reporting periods. For inquiries about data reported by a specific Continuum of Care, please contact that jurisdiction directly. CoC
+contact information can be found on the HUD Exchange website (https://www.hudexchange.info/grantees/contacts/).
+
+CoC Number: TN-504
+CoC Name: __Nashville-Davidson County CoC
+
+Monday, July 19, 2021
+
+Important Notes About This Data:This report is based on information provided to HUD by Continuums of Care (CoCs) in the fiscal year 2020 application for CoC Homeless Assistance Programs.
+HUD has conducted a limited data quality review but has not independently verified all of the information submitted by each CoC. The reader is therefore cautioned that since compliance with these
+standards may vary, the reliability and consistency of the Housing Inventory and Homeless Count data may also vary among CoCs. Additionally, a shift in the methodology a CoC uses to count the
+homeless may cause a change in homeless counts between reporting periods. For inquiries about data reported by a specific Continuum of Care, please contact that jurisdiction directly. CoC
+contact information can be found on the HUD Exchange website (https://www.hudexchange.info/grantees/contacts/).
+
+CoC Number: TN-504
+CoC Name: __Nashville-Davidson County CoC
+
+2020 Awards by Component and Renewal Type
+Total Award Amount
+$6,115,465.00
+$141,508
+
+$167,243
+
+New Projects
+
+Renewal Projects
+
+Expansion Projects
+
+Planning Projects
+
+UFA Projects
+
+YHDP Projects
+
+6
+$231,120
+$23,688
+
+5
+
+$3,538,624
+$1,569,726
+
+PH - Permanent Supportive Housing
+PH - Rapid Re-housing
+Joint TH-RRH
+Transitional Housing
+Supportive Services Only
+HMIS
+CoC Planning Project
+
+Number of Projects
+
+$443,556
+
+4
+
+3
+
+2
+
+1
+
+0
+PH Permanent
+Supportive
+Housing
+
+PH - Rapid Joint TH-RRH Transitional
+Re-housing
+Housing
+
+Supportive
+Services
+Only
+
+HMIS
+
+CoC Planning
+Project
+
+Monday, July 19, 2021
+
+Important Notes About This Data:This report is based on information provided to HUD by Continuums of Care (CoCs) in the fiscal year 2020 application for CoC Homeless Assistance Programs.
+HUD has conducted a limited data quality review but has not independently verified all of the information submitted by each CoC. The reader is therefore cautioned that since compliance with these
+standards may vary, the reliability and consistency of the Housing Inventory and Homeless Count data may also vary among CoCs. Additionally, a shift in the methodology a CoC uses to count the
+homeless may cause a change in homeless counts between reporting periods. For inquiries about data reported by a specific Continuum of Care, please contact that jurisdiction directly. CoC
+contact information can be found on the HUD Exchange website (https://www.hudexchange.info/grantees/contacts/).
+
+CoC Number: TN-504
+CoC Name: __Nashville-Davidson County CoC
+
+2020 Housing Inventory Summarized by Target Population and Bed Type
+Beds by Intended Household Type Served
+
+Veteran &amp; Youth Beds as a Proportion of Total Beds
+
+1400
+
+100%
+90%
+
+Proportion of Total Beds
+
+Total Number of Beds
+
+1200
+1000
+800
+600
+400
+
+80%
+70%
+60%
+50%
+40%
+30%
+20%
+
+200
+
+10%
+
+0
+Emergency
+Shelter
+
+Other
+Permanent
+Housing
+
+Permanent
+Supportive
+Housing
+
+Rapid ReHousing
+
+Safe Haven
+
+Child-Only Beds
+
+12
+
+0
+
+0
+
+0
+
+0
+
+0
+
+Adult-Only Beds
+
+959
+
+119
+
+789
+
+23
+
+5
+
+265
+
+Adult &amp; Child Beds¹
+
+197
+
+0
+
+244
+
+220
+
+0
+
+61
+
+0%
+
+Transitional
+Housing
+
+Emergency
+Shelter
+
+Other
+Permanent
+Permanent Supportive
+Housing
+Housing
+
+Rapid ReHousing
+
+Safe Haven
+
+Transitional
+Housing
+
+Other Beds
+
+1375
+
+119
+
+501
+
+226
+
+0
+
+212
+
+Veteran Beds
+
+9
+
+0
+
+532
+
+11
+
+5
+
+94
+
+Youth Beds
+
+12
+
+0
+
+0
+
+6
+
+0
+
+20
+
+¹Adult &amp; Child Beds refer to beds for households with one adult (age 18 or older) and at least one child (under the age of 18).
+
+Monday, July 19, 2021
+
+Important Notes About This Data:This report is based on information provided to HUD by Continuums of Care (CoCs) in the fiscal year 2020 application for CoC Homeless Assistance Programs.
+HUD has conducted a limited data quality review but has not independently verified all of the information submitted by each CoC. The reader is therefore cautioned that since compliance with these
+standards may vary, the reliability and consistency of the Housing Inventory and Homeless Count data may also vary among CoCs. Additionally, a shift in the methodology a CoC uses to count the
+homeless may cause a change in homeless counts between reporting periods. For inquiries about data reported by a specific Continuum of Care, please contact that jurisdiction directly. CoC
+contact information can be found on the HUD Exchange website (https://www.hudexchange.info/grantees/contacts/).
+
+CoC Number: TN-504
+CoC Name: __Nashville-Davidson County CoC
+
+2020 Point in Time Count Summarized by Household Type
+Emergency
+
+Proportion of Households Served by Program Type
+Emergency
+
+Transitional
+
+Transitional*
+
+Unsheltered
+
+1200
+
+Unsheltered
+
+1032
+
+Households without
+children¹
+
+Households with at least
+one adult and one child²
+
+Number of Persons
+
+1000
+
+800
+581
+
+600
+
+400
+
+200
+
+194
+
+154
+28
+
+3
+
+22
+
+2
+
+0
+
+Households with only
+children³
+
+Persons in
+households
+without
+children¹
+
+Persons in
+Persons in
+households with households with
+at least one
+only children³
+adult and one
+child²
+
+* Safe Haven programs are included in the Transitional Housing category.
+¹This category includes single adults, adult couples with no children, and groups of adults. ²This category includes households with one adult and at least one child under age 18.
+³This category includes persons under age 18, including children in one-child households, adolescent parents and their children, adolescent siblings, or other household configurations composed only of children.
+
+Monday, July 19, 2021
+
+Important Notes About This Data:This report is based on information provided to HUD by Continuums of Care (CoCs) in the fiscal year 2020 application for CoC Homeless Assistance Programs.
+HUD has conducted a limited data quality review but has not independently verified all of the information submitted by each CoC. The reader is therefore cautioned that since compliance with these
+standards may vary, the reliability and consistency of the Housing Inventory and Homeless Count data may also vary among CoCs. Additionally, a shift in the methodology a CoC uses to count the
+homeless may cause a change in homeless counts between reporting periods. For inquiries about data reported by a specific Continuum of Care, please contact that jurisdiction directly. CoC
+contact information can be found on the HUD Exchange website (https://www.hudexchange.info/grantees/contacts/).
+
+CoC Number: TN-504
+CoC Name: __Nashville-Davidson County CoC
+
+2020 Point-In-Time Count Proportion of Persons in each Age Group by Household Type
+Emergency
+
+Transitional*
+
+Unsheltered
+
+Persons in
+Persons in
+households
+households with at
+without children¹ least one adult and
+one child²
+
+Persons in
+Persons in
+households
+households with at
+without children¹ least one adult and
+one child²
+
+Persons in
+Persons in
+households
+households with at
+without children¹ least one adult and
+one child²
+
+100%
+90%
+80%
+70%
+60%
+50%
+40%
+30%
+20%
+10%
+0%
+
+Children Under Age 18
+
+Persons Age 18 to 24
+
+Persons Over Age 24
+
+* Safe Haven programs are included in the Transitional Housing category.
+¹This category includes single adults, adult couples with no children, and groups of adults. ²This category includes households with one adult and at least one child under age 18.
+
+Monday, July 19, 2021
+
+Important Notes About This Data:This report is based on information provided to HUD by Continuums of Care (CoCs) in the fiscal year 2020 application for CoC Homeless Assistance Programs.
+HUD has conducted a limited data quality review but has not independently verified all of the information submitted by each CoC. The reader is therefore cautioned that since compliance with these
+standards may vary, the reliability and consistency of the Housing Inventory and Homeless Count data may also vary among CoCs. Additionally, a shift in the methodology a CoC uses to count the
+homeless may cause a change in homeless counts between reporting periods. For inquiries about data reported by a specific Continuum of Care, please contact that jurisdiction directly. CoC
+contact information can be found on the HUD Exchange website (https://www.hudexchange.info/grantees/contacts/).
+
+CoC Number: TN-504
+CoC Name: __Nashville-Davidson County CoC
+
+2020 Point in Time Count Summarized by Chronically Homeless by Household Type
+Emergency
+
+Transitional*
+
+Unsheltered
+
+Emergency
+
+Unsheltered
+
+400
+
+3
+
+2
+
+1
+
+337
+
+350
+
+3
+
+Number of Persons
+
+Number of Households
+
+4
+
+Transitional*
+
+300
+250
+200
+
+189
+
+150
+100
+50
+1
+
+6
+
+0
+
+0
+Chronically Homeless households with at
+least one adult and one child²
+
+Chronically
+Homeless
+persons in
+households
+without
+children¹
+
+Chronically
+Chronically
+Homeless
+Homeless
+persons in
+persons in
+households with households with
+at least one
+only children³
+adult and one
+child²
+
+* Safe Haven programs are included in the Transitional Housing category.
+¹This category includes single adults, adult couples with no children, and groups of adults. ²This category includes households with one adult and at least one child under age 18.
+³This category includes persons under age 18, including children in one -child households, adolescent parents and their children, adolescent siblings, or other household configurations composed only of children.
+
+Monday, July 19, 2021
+
+Important Notes About This Data:This report is based on information provided to HUD by Continuums of Care (CoCs) in the fiscal year 2020 application for CoC Homeless Assistance Programs.
+HUD has conducted a limited data quality review but has not independently verified all of the information submitted by each CoC. The reader is therefore cautioned that since compliance with these
+standards may vary, the reliability and consistency of the Housing Inventory and Homeless Count data may also vary among CoCs. Additionally, a shift in the methodology a CoC uses to count the
+homeless may cause a change in homeless counts between reporting periods. For inquiries about data reported by a specific Continuum of Care, please contact that jurisdiction directly. CoC
+contact information can be found on the HUD Exchange website (https://www.hudexchange.info/grantees/contacts/).
+
+CoC Number: TN-504
+CoC Name: __Nashville-Davidson County CoC
+
+2020 Point in Time Count Summarized by Sub-Population
+500
+454
+
+450
+400
+
+Number of Persons
+
+352
+
+350
+300
+250
+
+224
+
+240
+203
+
+200
+
+178
+
+150
+
+129
+
+100
+
+117
+
+71
+
+50
+
+18
+
+17
+
+9
+
+3
+
+1
+
+3
+
+1
+
+0
+
+Severely
+Mentally Ill
+
+Chronic
+Substance
+Abuse
+
+Veterans
+
+Persons with
+HIV/AIDS
+
+Sheltered
+
+Victims of Unaccompanied Parenting
+Domestic
+Youth
+Youth
+Violence
+
+Children of
+Parenting
+Youth
+
+Unsheltered
+
+Monday, July 19, 2021
+
+</pre>
